@@ -1,0 +1,24 @@
+[
+  {
+    "namespace": "sendOnly",
+    "description": "Send-only identities: an address with its own Gmail SMTP server (OAuth2) and no incoming mailbox in Thunderbird.",
+    "functions": [
+      {
+        "name": "create",
+        "type": "function",
+        "async": true,
+        "parameters": [
+          { "name": "email", "type": "string" },
+          { "name": "fullName", "type": "string" }
+        ]
+      },
+      { "name": "list", "type": "function", "async": true, "parameters": [] },
+      {
+        "name": "remove",
+        "type": "function",
+        "async": true,
+        "parameters": [{ "name": "identityId", "type": "string" }]
+      }
+    ]
+  }
+]
